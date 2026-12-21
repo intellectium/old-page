@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Детский центр «Интеллектиум», ул. Оптиков — Приморский район</title>
-<meta name="description" content="Детский центр в Приморском районе СПб: математика, олимпиадная математика, русский язык, программирование. Мини-группы до 6 человек. Бесплатная диагностика.">
+<meta name="description" content="Детский центр в Приморском районе СПб: математика, олимпиадная математика, программирование. Мини-группы до 6 человек. Бесплатная диагностика.">
 <meta name="theme-color" content="#2563EB">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
-<link rel="preload" as="image" href="images/olimp-klass.jpg">
+<link rel="preload" as="image" href="images/glavnaya-hero.jpg">
 <!-- ПИКСЕЛЬ ВК: вставить сюда, когда клиент пришлёт ID -->
 <style>
   :root{
@@ -64,8 +64,8 @@
   .ticks svg{flex:none}
   .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;align-items:center}
   .hero-photo{flex:1 1 380px;min-width:0;max-width:500px;margin:0 auto;align-self:flex-end;position:relative}
-  .hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:28px 28px 0 0}
-  .float{position:absolute;left:-20px;top:32px;background:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 14px 34px rgba(23,37,84,.16);display:flex;align-items:center;gap:12px}
+  .hero-photo img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 50%;border-radius:28px 28px 0 0}
+  .float{position:absolute;left:-20px;top:-46px;background:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 14px 34px rgba(23,37,84,.16);display:flex;align-items:center;gap:12px}
   .float b{display:block;font-weight:800;font-size:18px;line-height:1.2}
   .float small{font-size:13px;color:var(--muted)}
 
@@ -77,7 +77,7 @@
   .facts span{font-size:14px;color:var(--muted);line-height:1.3}
 
   /* Направления */
-  .dir-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:20px;margin-top:40px}
+  .dir-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:20px;margin-top:40px}
   .dir-card{background:var(--bg);border-radius:var(--r);padding:28px;display:flex;flex-direction:column}
   .dir-card.own{background:#fff;border:1.5px solid var(--line)}
   .dir-badge{display:inline-flex;align-self:flex-start;align-items:center;min-height:26px;padding:4px 10px;border-radius:999px;background:var(--tint);color:var(--blue-900);font-weight:700;font-size:12px;margin-bottom:16px}
@@ -162,7 +162,7 @@
 
     .facts{grid-template-columns:1fr;gap:0;padding:8px 24px}
     .float{left:16px;top:16px}
-    .hero-photo img{aspect-ratio:4/3}
+    .hero-photo img{aspect-ratio:1/1}
     .hero-photo{max-width:none}
     .facts>div{border-right:0!important;padding:14px 0!important;border-bottom:1px solid var(--line)}
     .facts>div:last-child{border-bottom:0}
@@ -211,7 +211,6 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:none;-webkit-hyphens:none}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
 <g id="i-math" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5.5"/><path d="M6.8 8.4h3.1M8.35 6.85v3.1"/><path d="M14.1 8.4h3.1"/><path d="M6.9 14.6l2.9 2.9M9.8 14.6l-2.9 2.9"/><path d="M14.1 15.2h3.1" stroke="#FFC83D"/><circle cx="15.65" cy="13.1" r=".95" fill="#FFC83D" stroke="none"/><circle cx="15.65" cy="17.3" r=".95" fill="#FFC83D" stroke="none"/></g>
 <g id="i-olymp" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7.6 3l2.6 5.4M16.4 3l-2.6 5.4"/><circle cx="12" cy="15" r="6.1"/><path d="M12 11.6l1.05 2.12 2.35.34-1.7 1.65.4 2.33L12 16.69l-2.1 1.1.4-2.33-1.7-1.65 2.35-.34z" fill="#FFC83D" stroke="none"/></g>
-<g id="i-rus" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.2h7.6L18 7.6v13.2H6z"/><path d="M13.6 3.2v4.4H18"/><path d="M9 12.2h6M9 15.4h6"/><path d="M9 18.6h3.4" stroke="#FFC83D"/></g>
 <g id="i-code" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="4.5"/><path d="M9.4 9.9L7.1 12l2.3 2.1"/><path d="M14.6 9.9L16.9 12l-2.3 2.1" stroke="#FFC83D"/><path d="M12.9 8.9l-1.8 6.2"/></g>
 <g id="i-clock" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12.6" r="8.2"/><path d="M12 7.8v4.8l3 1.8" stroke="#FFC83D"/><path d="M9 2.6h6"/></g>
 <g id="i-chat" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 13.4c0 3.4-3.3 6.1-7.4 6.1-.9 0-1.8-.1-2.6-.4L5.6 21l1.1-3.3c-1.3-1.1-2.1-2.6-2.1-4.3 0-3.4 3.3-6.1 7.4-6.1s8.4 2.7 8.4 6.1z"/><circle cx="9.4" cy="13.2" r="1" fill="currentColor" stroke="none"/><circle cx="12.8" cy="13.2" r="1" fill="#FFC83D" stroke="none"/><circle cx="16.2" cy="13.2" r="1" fill="currentColor" stroke="none"/></g>
@@ -244,13 +243,13 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:none;-webkit-hyphens:none}
 <section class="hero">
   <div class="wrap">
     <div class="hero-text">
-      <div class="pill"><span>1–7 класс</span>Приморский район · Набор 2026/2027</div>
-      <h1>Детский центр «Интеллектиум»: математика, русский язык и программирование в мини-группах до 6 человек</h1>
+      <div class="pill"><span>1–8 класс</span>Приморский район · Набор 2026/2027</div>
+      <h1>Математика и программирование для <span style="white-space:nowrap">1–8 класса</span> в мини-группах до 6 человек</h1>
       <p class="lead">Каждому ребёнку — своя программа и свой темп, но рядом со сверстниками, а не один на один с учебником.</p>
       <ul class="ticks">
         <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2563EB"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>До 6 человек в мини-группе</li>
-        <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2563EB"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>1–7 класс по направлениям центра</li>
-        <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2563EB"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Первое занятие — бесплатная диагностика</li>
+        <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2563EB"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>1–7 класс — математика, 1–8 класс — программирование</li>
+        <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#2563EB"/><path d="M7.5 12.5l3 3 6-6.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Первое занятие — бесплатно</li>
       </ul>
       <div class="hero-actions">
         <a class="btn btn-blue" href="#napravleniya">Выбрать направление</a>
@@ -258,10 +257,10 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:none;-webkit-hyphens:none}
       </div>
     </div>
     <div class="hero-photo">
-      <img src="images/olimp-klass.jpg" alt="Ученики на занятии в мини-группе" width="720" height="540" fetchpriority="high">
+      <img src="images/glavnaya-hero.jpg" alt="Двое учеников разного возраста на занятии" width="1000" height="1000" fetchpriority="high">
       <div class="float">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="#FFC83D" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.2 1.3-6.6-4.9-4.6 6.6-.8z"/></svg>
-        <div><b>5,0</b><small>70+ отзывов на Яндекс Картах</small></div>
+        <div><b>5,0</b><small>90+ отзывов на Яндекс Картах</small></div>
       </div>
     </div>
   </div>
@@ -271,8 +270,8 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:none;-webkit-hyphens:none}
 <div class="wrap facts">
   <div><b>9 лет</b><span>центру, <br>с 2017 года</span></div>
   <div><b>до 6</b><span>человек <br>в группе</span></div>
-  <div><b>4</b><span>направления <br>для 1–7 класса</span></div>
-  <div><b>5,0</b><span>на Яндекс Картах, <br>70+ отзывов</span></div>
+  <div><b>10+</b><span>призёров олимпиад <br>каждый год</span></div>
+  <div><b>5,0</b><span>на Яндекс Картах, <br>90+ отзывов</span></div>
 </div>
 
 <!-- НАПРАВЛЕНИЯ -->
@@ -294,25 +293,17 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:none;-webkit-hyphens:none}
       <div class="dir-card own">
         <div class="ico-box"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-olymp"/></svg></div>
         <span class="dir-badge">Собственная методика центра</span><h3>Олимпиадная математика</h3>
-        <p>Для тех, кому мало школьной программы: нестандартные задачи, подготовка к олимпиадам и к поступлению в школы городского набора. Занимаемся с 2021 года, каждый год 10 и больше призёров. 1–5 класс.</p>
+        <p>Для тех, кому мало школьной программы: нестандартные задачи, подготовка к олимпиадам и к поступлению в школы городского набора. Занимаемся с 2020 года, каждый год 10 и больше призёров. 1–6 класс.</p>
         <div class="dir-price"><b>от 4 500 ₽/мес</b><span>1 раз в неделю</span></div>
         <a class="btn btn-blue dir-cta" href="olimpiadnaya.html">Подробнее и записаться</a>
         <p class="dir-extra"><a class="js-cal" href="/olimpiady/">Календарь олимпиад сезона 2026/27 →</a></p>
       </div>
 
       <div class="dir-card own">
-        <div class="ico-box"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-rus"/></svg></div>
-        <span class="dir-badge">Собственная методика центра</span><h3>Русский язык</h3>
-        <p>Работа над ошибками и правилами параллельно со школьной программой, для 4 класса — с подготовкой к ВПР.</p>
-        <div class="dir-price"><b>7 500 ₽/мес</b><span>2 раза в неделю</span></div>
-        <a class="btn btn-blue dir-cta" href="russkiy.html">Подробнее и записаться</a>
-      </div>
-
-      <div class="dir-card own">
         <div class="ico-box"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-code"/></svg></div>
         <span class="dir-badge">Собственная методика центра</span><h3>Программирование</h3>
-        <p>Не просто пользоваться гаджетами, а создавать: игры, 3D-графика, олимпиадное программирование на Python.</p>
-        <div class="dir-price"><b>7 500 ₽/мес</b><span>1 раз в неделю, 90 минут</span></div>
+        <p>Не просто пользоваться гаджетами, а писать свои программы: Python через математику для 3–8 класса, Python через электронику с января, Scratch для 1–2 класса.</p>
+        <div class="dir-price"><b>7 500 ₽/мес</b><span>Python, 1 раз в неделю, 90 минут</span></div>
         <a class="btn btn-blue dir-cta" href="programmirovanie.html">Подробнее и записаться</a>
         <p class="dir-extra"><a class="js-cal" href="/olimpiady/">Олимпиады по программированию: даты сезона →</a></p>
       </div>
@@ -332,9 +323,9 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:none;-webkit-hyphens:none}
     </div>
     <div style="flex:1 1 320px;min-width:0">
       <ul class="cal-list" id="calDates">
-        <li><b>до 28 сентября</b><span>Олимпиада Учи.ру по информатике, онлайн</span></li>
-        <li><b>6–10 октября</b><span>«Невский интеграл», онлайн, 1–5 класс</span></li>
-        <li><b>19–23 октября</b><span>ВсОШ по информатике, 5–7 класс</span></li>
+        <li><b>17 января</b><span>Олимпиада ЮМШ, очный заключительный тур, 4–5 класс</span></li>
+        <li><b>ориентировочно 24 января</b><span>Открытая олимпиада ФМЛ № 30, второй тур, 1–4 класс</span></li>
+        <li><b>14 февраля</b><span>СПб математическая олимпиада начальной школы, финал, 1–4 класс</span></li>
       </ul>
       <p class="cal-note">Ближайшие олимпиады сезона</p>
     </div>
@@ -378,7 +369,7 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:none;-webkit-hyphens:none}
     <div class="faq">
       <details style="background:var(--bg)">
         <summary>Какие направления есть в детском центре «Интеллектиум»?</summary>
-        <p>Математика, олимпиадная математика, русский язык и программирование. Все курсы — по собственной методике центра, математику и олимпиадную математику ведёт лично основатель. Занимаемся с учениками 1–7 класса.</p>
+        <p>Математика, олимпиадная математика и программирование. Все эти курсы — по собственной методике центра, олимпиадную математику ведёт лично основатель. Математика — для 1–7 класса, программирование — для 1–8.</p>
       </details>
       <details style="background:var(--bg)">
         <summary>Сколько стоят занятия?</summary>
@@ -409,7 +400,7 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:none;-webkit-hyphens:none}
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type": "Question","name": "Какие направления есть в детском центре «Интеллектиум»?","acceptedAnswer": {"@type": "Answer","text": "Математика, олимпиадная математика, русский язык и программирование. Все курсы — по собственной методике центра, математику и олимпиадную математику ведёт лично основатель. Занимаемся с учениками 1–7 класса."}},
+    {"@type": "Question","name": "Какие направления есть в детском центре «Интеллектиум»?","acceptedAnswer": {"@type": "Answer","text": "Математика, олимпиадная математика и программирование. Все эти курсы — по собственной методике центра, олимпиадную математику ведёт лично основатель. Математика — для 1–7 класса, программирование — для 1–8."}},
     {"@type": "Question","name": "Сколько стоят занятия?","acceptedAnswer": {"@type": "Answer","text": "От 4 500 ₽ в месяц при формате 1 раз в неделю, 7 500 ₽ при формате 2 раза в неделю — в зависимости от направления. Точную цену и формат по конкретному предмету смотрите на странице направления."}},
     {"@type": "Question","name": "Где находится центр?","acceptedAnswer": {"@type": "Answer","text": "Санкт-Петербург, ул. Оптиков, 45к1, Приморский район. От метро Беговая и Старая Деревня — 15–20 минут пешком. Занятия проходят только очно."}},
     {"@type": "Question","name": "Сколько детей занимается в одной группе?","acceptedAnswer": {"@type": "Answer","text": "Мини-группы до 6 человек. У каждого ребёнка своя программа и свой темп даже внутри одной группы — сильного не тормозят, а тому, кому нужно больше времени, не гонят вперёд."}},
@@ -433,13 +424,13 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:none;-webkit-hyphens:none}
         <select name="grade" required>
           <option value="" selected disabled>Выберите класс</option>
           <option>В 1 класс</option><option>Во 2 класс</option><option>В 3 класс</option><option>В 4 класс</option>
-          <option>В 5 класс</option><option>В 6 класс</option><option>В 7 класс</option>
+          <option>В 5 класс</option><option>В 6 класс</option><option>В 7 класс</option><option>В 8 класс</option>
         </select>
       </label>
       <label>Какое направление интересует?
         <select name="interest" required>
           <option value="" selected disabled>Выберите направление</option>
-          <option>Математика</option><option>Олимпиадная математика</option><option>Русский язык</option>
+          <option>Математика</option><option>Олимпиадная математика</option>
           <option>Программирование</option><option>Пока не решили</option>
         </select>
       </label>
@@ -456,7 +447,7 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:none;-webkit-hyphens:none}
     <img src="images/logo-white.png" alt="Интеллектиум" width="140" height="36" loading="lazy">
     <div class="info">
       <p>Детский центр «Интеллектиум» · Санкт-Петербург, ул. Оптиков, 45к1 · <a class="js-tel" href="tel:+79818962575">+7 (981) 896-25-75</a></p>
-      <p>Математика · Олимпиадная математика · Русский язык · Программирование · <a class="js-cal" href="/olimpiady/">Календарь олимпиад</a> · Учебный год 2026/2027 · <a href="/privacy.html">Политика конфиденциальности</a></p>
+      <p>Математика · Олимпиадная математика · Программирование · <a class="js-cal" href="/olimpiady/">Календарь олимпиад</a> · Учебный год 2026/2027 · <a href="/privacy.html">Политика конфиденциальности</a></p>
     </div>
   </div>
 </footer>
@@ -483,7 +474,10 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:none;-webkit-hyphens:none}
       if(!form.checkValidity()){ form.reportValidity(); return; }
       var btn = form.querySelector('button[type=submit]');
       if(btn){ btn.disabled = true; btn.textContent = 'Отправляем…'; }
-      fetch(SCRIPT_URL, { method:'POST', mode:'no-cors', body:new FormData(form) })
+      var utm = new URLSearchParams(location.search).get('utm_content') || 'без метки';
+      var data = new FormData(form);
+      data.set('source', data.get('source') + ' / ' + utm);
+      fetch(SCRIPT_URL, { method:'POST', mode:'no-cors', body:data })
         .catch(function(){})
         .finally(function(){
           goal('form_submit');
