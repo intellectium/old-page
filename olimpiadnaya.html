@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Олимпиадная математика для 1–6 класса — Приморский район, «Интеллектиум»</title>
-<meta name="description" content="Олимпиадная математика, Приморский район, ул. Оптиков. Мини-группы до 6 человек, своя программа каждому. Каждый год 10+ призёров. Свой онлайн-тренажёр к олимпиаде. Диагностика бесплатно.">
+<meta name="description" content="Олимпиадная математика, Приморский район, ул. Оптиков. Мини-группы до 6 человек, своя программа каждому. Каждый год 10+ призёров. Домашние задания на своей онлайн-платформе. Диагностика бесплатно.">
 <meta name="theme-color" content="#2563EB">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -66,6 +66,8 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:none;-webkit-hyphens:none}
   .hero-photo>img{order:2}
   .float,.hero-float{position:static!important;order:1;left:auto!important;top:auto!important;margin:0 0 14px!important;align-self:flex-start;box-shadow:0 6px 18px rgba(23,37,84,.10)!important}
 }
+@media (max-width:600px){.steps-strip{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.steps-strip>div{flex:0 0 78%;scroll-snap-align:start}}
+.swipe-hint{display:none}@media (max-width:600px){.swipe-hint{display:inline;font-weight:700;color:#2563EB}}
 </style>
 </head>
 <body>
@@ -74,7 +76,7 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:none;-webkit-hyphens:none}
 <div style="max-width: 1200px; margin: 0 auto; padding: 12px 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
 <a href="/" aria-label="Интеллектиум — на главную" style="display: flex"><img loading="lazy" src="images/logo-dark.png" alt="Интеллектиум — математика и программирование" style="width: 156px; height: auto; display: block"></a>
 <nav class="nav" aria-label="Разделы страницы" style="display: flex; gap: 28px">
-<a href="#results">Результаты</a><a href="#how">Как устроено</a><a href="#trainer">Тренажёры</a><a href="#prices">Цены</a><a href="#teacher">Педагог</a><a href="#faq">Вопросы</a>
+<a href="#results">Результаты</a><a href="#how">Как устроено</a><a href="#platform">Домашние задания</a><a href="#prices">Цены</a><a href="#teacher">Педагог</a><a href="#faq">Вопросы</a>
 </nav>
 <div style="display: flex; align-items: center; gap: 18px">
 <a class="hdr-phone js-tel" href="tel:+79818962575" style="color: #0F1B3D; font-weight: 700; text-decoration: none; white-space: nowrap; font-size: 16px">+7 (981) 896-25-75</a>
@@ -237,40 +239,49 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:none;-webkit-hyphens:none}
 </section>
 
 
-<!-- ОНЛАЙН-ТРЕНАЖЁРЫ -->
-<section id="trainer" style="padding: 88px 0">
+<!-- ПЛАТФОРМА -->
+<section id="platform" style="padding: 88px 0">
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: center">
 <div style="flex: 1 1 440px; min-width: 0">
 <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #2563EB">Между занятиями</div>
-<h2 style="margin: 12px 0 0; font-size: clamp(28px, 3.2vw, 40px); line-height: 1.12; font-weight: 800; letter-spacing: -0.02em">Свои онлайн-тренажёры для подготовки к олимпиадам</h2>
-<p style="margin: 18px 0 0; color: #34415F; max-width: 56ch">К Санкт-Петербургской математической олимпиаде начальной школы мы собрали тренажёр: виды задач и темы, которые часто встречаются на этой олимпиаде. Задачи каждый раз новые — решать можно сколько угодно.</p>
+<h2 style="margin: 12px 0 0; font-size: clamp(28px, 3.2vw, 40px); line-height: 1.12; font-weight: 800; letter-spacing: -0.02em">Домашние задания на нашей онлайн-платформе</h2>
+<p style="margin: 18px 0 0; color: #34415F; max-width: 56ch">У центра своя платформа. Дома ребёнок открывает тему урока: сначала короткое объяснение, потом задачи, которые проверяются сразу. Обычно на это уходит 15–20 минут.</p>
 <ul style="list-style: none; margin: 24px 0 0; padding: 0; display: flex; flex-direction: column; gap: 12px">
-<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex: none; margin-top: 2px"><circle cx="12" cy="12" r="12" fill="#2563EB"></circle><path d="M7.5 12.5l3 3 6-6.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Для 1–4 классов, 14 видов задач и пробная олимпиада из 10 задач</li>
-<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex: none; margin-top: 2px"><circle cx="12" cy="12" r="12" fill="#2563EB"></circle><path d="M7.5 12.5l3 3 6-6.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Ребёнок решает дома, педагог видит его успехи и разбирает на занятии то, что не получилось</li>
-<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex: none; margin-top: 2px"><circle cx="12" cy="12" r="12" fill="#FFC83D"></circle><path d="M7.5 12.5l3 3 6-6.5" stroke="#0F1B3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span><strong style="font-weight: 800">Для наших учеников доступ бесплатный</strong> — ссылку даёт преподаватель</span></li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex: none; margin-top: 2px"><circle cx="12" cy="12" r="12" fill="#2563EB"></circle><path d="M7.5 12.5l3 3 6-6.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Если задача не выходит, платформа подсказывает. Если совсем трудно, даёт задачи попроще для разминки</li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex: none; margin-top: 2px"><circle cx="12" cy="12" r="12" fill="#2563EB"></circle><path d="M7.5 12.5l3 3 6-6.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Баллов и рейтингов нет. Тема готова, когда во всех видах задач появится «Получилось»</li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex: none; margin-top: 2px"><circle cx="12" cy="12" r="12" fill="#2563EB"></circle><path d="M7.5 12.5l3 3 6-6.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Педагог видит, где ребёнок застрял, и разбирает это на занятии</li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex: none; margin-top: 2px"><circle cx="12" cy="12" r="12" fill="#2563EB"></circle><path d="M7.5 12.5l3 3 6-6.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Перед олимпиадами — тренажёры по темам, которые там встречаются</li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex: none; margin-top: 2px"><circle cx="12" cy="12" r="12" fill="#2563EB"></circle><path d="M7.5 12.5l3 3 6-6.5" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>За задачи ребёнок получает монеты. Сам выбирает, на что копить, и в мае обменивает их на приз в центре</li>
+<li style="display: flex; gap: 12px; align-items: flex-start"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex: none; margin-top: 2px"><circle cx="12" cy="12" r="12" fill="#FFC83D"></circle><path d="M7.5 12.5l3 3 6-6.5" stroke="#0F1B3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span><strong style="font-weight: 800">Для учеников «Интеллектиума» платформа бесплатная</strong></span></li>
 </ul>
 </div>
-<div style="flex: 1 1 400px; min-width: 0; max-width: 500px; margin: 0 auto; width: 100%">
-<div style="background: #F4F7FE; border: 1px solid #E1E8F7; border-radius: 28px; padding: 18px; display: flex; flex-direction: column; gap: 12px">
-<div style="background: #1E3A8A; color: #FFFFFF; border-radius: 18px; padding: 20px 22px">
-<span style="display: inline-flex; align-items: center; height: 26px; padding: 0 12px; border-radius: 999px; background: #FFC83D; color: #0F1B3D; font-size: 13px; font-weight: 800">1–4 класс</span>
-<div style="margin-top: 10px; font-size: 22px; font-weight: 800; line-height: 1.2">Тренажёр к олимпиаде</div>
-<div style="margin-top: 4px; font-size: 14px; color: #DCE6FF">Санкт-Петербургская математическая олимпиада начальной школы</div>
+<div style="flex: 1 1 380px; min-width: 0">
+<div style="display: flex; justify-content: center; align-items: flex-start; max-width: 520px; margin: 0 auto">
+<div style="width: 48%; max-width: 240px; position: relative; z-index: 2; margin-right: 4%"><div style="background: #0F1B3D; border-radius: 34px; padding: 8px; box-shadow: 0 24px 50px rgba(23,37,84,0.20)"><img loading="lazy" src="images/kabinet-glavnaya.jpg" alt="Кабинет ученика: острова тем, цель недели и прогресс группы" width="487" height="900" style="width: 100%; height: auto; aspect-ratio: 487 / 900; border-radius: 27px; display: block"></div></div>
+<div style="width: 48%; max-width: 240px; position: relative; z-index: 1; margin-top: 48px"><div style="background: #0F1B3D; border-radius: 34px; padding: 8px; box-shadow: 0 24px 50px rgba(23,37,84,0.20)"><img loading="lazy" src="images/kabinet-prizy.jpg" alt="Витрина призов: на что ребёнок копит монеты" width="487" height="900" style="width: 100%; height: auto; aspect-ratio: 487 / 900; border-radius: 27px; display: block"></div></div>
 </div>
-<div style="background: #FFFFFF; border-radius: 18px; padding: 18px 20px">
-<div style="display: flex; justify-content: space-between; gap: 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #2563EB"><span>Вид 1 из 14</span><span style="color: #51607F; text-transform: none; letter-spacing: 0; font-weight: 600">Золотой дракон · 3 класс</span></div>
-<div style="margin-top: 4px; font-size: 18px; font-weight: 800">Не меньше, чем</div>
-<p style="margin: 12px 0 0; font-size: 15px; line-height: 1.5; color: #0F1B3D">В коробке у Саши 8 карандашей — простые и цветные. Однажды Саша достал 4 карандаша: простых среди них 3, цветных — 1. В другой раз достал 7: цветных 5, простых 2. Сколько простых карандашей в коробке?</p>
-<div style="margin-top: 14px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap">
-<div style="width: 92px; min-height: 46px; border: 1.5px solid #0F1B3D; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: #8A96B5; font-size: 18px; font-weight: 700">?</div>
-<span style="font-size: 15px; font-weight: 600">карандашей</span>
-</div>
-<div style="margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap">
-<span style="flex: 1 1 140px; min-height: 44px; border-radius: 10px; background: #FFC83D; color: #0F1B3D; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; font-size: 15px">Проверить</span>
-<span style="flex: 1 1 120px; min-height: 44px; border-radius: 10px; border: 1.5px solid #2563EB; color: #2563EB; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; font-size: 15px">Подсказка</span>
+<p style="margin: 16px 4px 0; color: #51607F; font-size: 13px; text-align: center">Кабинет ученика на телефоне: темы-острова и витрина призов</p>
 </div>
 </div>
-<p style="margin: 0 4px 2px; color: #51607F; font-size: 13px">Решение ребёнок записывает в тетради, как на олимпиаде, а в тренажёр вводит только ответ.</p>
+<div style="max-width: 1200px; margin: 64px auto 0; padding: 0 24px">
+<h3 style="margin: 0; font-size: clamp(22px, 2.4vw, 28px); line-height: 1.2; font-weight: 800; letter-spacing: -0.01em">Как проходит объяснение темы</h3>
+<p style="margin: 10px 0 0; color: #51607F; max-width: 64ch">Тема «Оценка в худшем случае»: сколько пуговиц достать не глядя, чтобы чёрная попалась наверняка. Объяснение идёт по шагам, ребёнок листает его сам.<span class="swipe-hint"> Листайте вбок →</span></p>
+<div class="steps-strip" style="margin-top: 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 20px">
+<div style="background: #F4F7FE; border-radius: 22px; padding: 14px 14px 18px">
+<img loading="lazy" src="images/obyasnenie-1.jpg" alt="Объяснение на платформе, шаг: Задача в картинке" width="487" height="556" style="width: 100%; height: auto; aspect-ratio: 487 / 556; border-radius: 14px; display: block; border: 1px solid #E1E8F7">
+<div style="margin-top: 14px; display: flex; gap: 10px; align-items: flex-start"><span style="flex: none; width: 28px; height: 28px; border-radius: 50%; background: #2563EB; color: #fff; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 14px">1</span><div><div style="font-weight: 800; font-size: 17px; line-height: 1.3">Задача в картинке</div><div style="margin-top: 4px; color: #51607F; font-size: 15px; line-height: 1.45">Условие нарисовано: мешок, пуговицы и Петя</div></div></div>
+</div>
+<div style="background: #F4F7FE; border-radius: 22px; padding: 14px 14px 18px">
+<img loading="lazy" src="images/obyasnenie-3.jpg" alt="Объяснение на платформе, шаг: Сначала подумай сам" width="487" height="556" style="width: 100%; height: auto; aspect-ratio: 487 / 556; border-radius: 14px; display: block; border: 1px solid #E1E8F7">
+<div style="margin-top: 14px; display: flex; gap: 10px; align-items: flex-start"><span style="flex: none; width: 28px; height: 28px; border-radius: 50%; background: #2563EB; color: #fff; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 14px">2</span><div><div style="font-weight: 800; font-size: 17px; line-height: 1.3">Сначала подумай сам</div><div style="margin-top: 4px; color: #51607F; font-size: 15px; line-height: 1.45">Платформа не спешит с ответом, а задаёт вопрос</div></div></div>
+</div>
+<div style="background: #F4F7FE; border-radius: 22px; padding: 14px 14px 18px">
+<img loading="lazy" src="images/obyasnenie-4.jpg" alt="Объяснение на платформе, шаг: Разбор по шагам" width="487" height="556" style="width: 100%; height: auto; aspect-ratio: 487 / 556; border-radius: 14px; display: block; border: 1px solid #E1E8F7">
+<div style="margin-top: 14px; display: flex; gap: 10px; align-items: flex-start"><span style="flex: none; width: 28px; height: 28px; border-radius: 50%; background: #2563EB; color: #fff; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 14px">3</span><div><div style="font-weight: 800; font-size: 17px; line-height: 1.3">Разбор по шагам</div><div style="margin-top: 4px; color: #51607F; font-size: 15px; line-height: 1.45">Петя достаёт пуговицы по одной, и счёт идёт на экране</div></div></div>
+</div>
+<div style="background: #F4F7FE; border-radius: 22px; padding: 14px 14px 18px">
+<img loading="lazy" src="images/obyasnenie-6.jpg" alt="Объяснение на платформе, шаг: Вывод" width="487" height="556" style="width: 100%; height: auto; aspect-ratio: 487 / 556; border-radius: 14px; display: block; border: 1px solid #E1E8F7">
+<div style="margin-top: 14px; display: flex; gap: 10px; align-items: flex-start"><span style="flex: none; width: 28px; height: 28px; border-radius: 50%; background: #2563EB; color: #fff; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; font-size: 14px">4</span><div><div style="font-weight: 800; font-size: 17px; line-height: 1.3">Вывод</div><div style="margin-top: 4px; color: #51607F; font-size: 15px; line-height: 1.45">Ответ и почему нужно именно столько</div></div></div>
 </div>
 </div>
 </div>
