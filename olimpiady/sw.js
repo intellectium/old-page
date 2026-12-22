@@ -2,11 +2,10 @@
    Страница и картинки берутся из кэша (быстро и работает офлайн),
    данные с датами — всегда из сети, с откатом на кэш. */
 
-var CACHE = "olimpiady-v1";
+var CACHE = "olimpiady-v2";
 var SHELL = [
   "./",
   "./index.html",
-  "./logo.png",
   "./icon-192.png",
   "./icon-512.png",
   "./manifest.webmanifest"
