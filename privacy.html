@@ -6,26 +6,203 @@
 <title>Политика обработки персональных данных — детский центр «Интеллектиум»</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{--blue:#343F9E;--bg:#F7F8FC;--text:#22263D;--muted:#5A6079;--mist:#E4E7F5}
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:'Nunito',sans-serif;color:var(--text);background:var(--bg);line-height:1.7;font-size:16px}
-  .wrap{max-width:820px;margin:0 auto;padding:56px 24px 80px}
-  h1{font-weight:900;font-size:clamp(1.5rem,3.4vw,2.1rem);line-height:1.25;margin-bottom:8px;color:var(--blue)}
-  .updated{color:var(--muted);font-size:.9rem;margin-bottom:36px}
-  h2{font-weight:800;font-size:1.15rem;margin:34px 0 12px;color:var(--text)}
-  p{margin-bottom:12px;color:var(--text)}
-  ul{margin:0 0 12px 22px}
-  li{margin-bottom:7px}
-  a{color:var(--blue);font-weight:700}
-  .box{background:#fff;border:1px solid var(--mist);border-radius:16px;padding:22px 26px;margin-bottom:14px}
-  .box p:last-child{margin-bottom:0}
-  footer{border-top:1px solid var(--mist);margin-top:44px;padding-top:24px;color:var(--muted);font-size:.9rem}
+  :root{
+    --sky:#8CD7F6; --lime:#A2D733; --green:#44BC60; --deep:#2D8639; --deep-2:#236B2D;
+    --ink:#333232; --ink-2:#565454; --line:#D9DEDC; --pale:#E4F5FD;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:84px}
+  body{font-family:"Golos Text",Arial,sans-serif;font-weight:500;background:#fff;color:var(--ink);line-height:1.5;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:clip}
+  img{max-width:100%;display:block;height:auto}
+  a{color:var(--deep)} a:hover{color:var(--deep-2)}
+  :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+  .wrap{max-width:1248px;margin:0 auto;padding:0 24px}
+  section{padding:96px 0}
+  h1,h2,h3{font-weight:800;letter-spacing:-.025em;overflow-wrap:break-word}
+  h1{font-size:clamp(34px,4.1vw,58px);line-height:1.08}
+  h2{font-size:clamp(29px,3.5vw,46px);line-height:1.1;text-wrap:balance}
+  h3{font-size:25px;line-height:1.15}
+  .label{font-size:17px;font-weight:600;margin-bottom:12px}
+  p,li{text-wrap:pretty}
+  .lead{margin-top:20px;max-width:64ch}
+  .mark{background:linear-gradient(transparent 10%,var(--lime) 10%,var(--lime) 97%,transparent 97%);padding:0 .14em;margin:0 -.04em;white-space:nowrap}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:12px 28px;font-family:inherit;font-weight:700;font-size:17px;line-height:1.25;text-align:center;text-decoration:none;border:0;cursor:pointer;background:var(--deep);color:#fff}
+  .btn:hover{background:var(--deep-2);color:#fff}
+  .btn-dark{background:var(--ink)} .btn-dark:hover{background:#000}
+
+  /* Шапка */
+  .site-header{position:sticky;top:0;z-index:50;background:#fff}
+  .site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px}
+  .logo{display:block;color:var(--ink);flex:none} .logo:hover{color:var(--ink)}
+  .logo svg{display:block;width:152px;height:50px}
+  .nav{display:flex;gap:26px}
+  .nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:16px;padding:10px 0;white-space:nowrap}
+  .nav a:hover{text-decoration:underline;text-decoration-color:var(--lime);text-decoration-thickness:4px;text-underline-offset:8px}
+  .contacts{display:flex;align-items:center;gap:20px}
+  .phone{color:var(--ink);font-weight:700;text-decoration:none;white-space:nowrap}
+  .hdr-cta{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;background:var(--deep);color:#fff;font-weight:700;font-size:16px;text-decoration:none}
+  .hdr-cta:hover{background:var(--deep-2);color:#fff}
+
+  /* Первый экран: фото со ступенчатым краем, как левая половина логотипа */
+  .hero{position:relative;background:var(--sky);padding:0;overflow:hidden}
+  .hero .wrap{position:relative;z-index:2}
+  .hero-text{width:53%;padding:60px 0 104px}
+  .place{font-weight:600}
+  .place b{display:inline-block;background:#fff;padding:3px 10px;margin-right:10px;font-weight:700}
+  .hero h1{margin-top:20px}
+  .hero .lead{font-size:clamp(17px,1.45vw,20px);max-width:44ch}
+  .ticks{list-style:none;margin-top:24px;display:grid;gap:10px}
+  .ticks li{display:flex;gap:12px;align-items:flex-start;font-weight:600}
+  .ticks svg{flex:none;width:26px;height:26px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:32px;align-items:center}
+  .btn-text{color:var(--ink);font-weight:700;text-decoration:none} .btn-text:hover{color:var(--ink);text-decoration:underline}
+  .hero-photo{--s:clamp(30px,3.6vw,64px);position:absolute;z-index:1;right:0;top:0;bottom:0;width:44%;
+    clip-path:polygon(calc(var(--s)*2) 0,100% 0,100% 100%,calc(var(--s)*2) 100%,calc(var(--s)*2) 88%,var(--s) 88%,var(--s) 70%,0 70%,0 34%,var(--s) 34%,var(--s) 16%,calc(var(--s)*2) 16%)}
+  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+  .steps{position:absolute;right:0;bottom:0;width:60%;height:84px;background:var(--green);clip-path:polygon(0 100%,0 50%,12% 50%,12% 0,100% 0,100% 100%)}
+
+  /* Факты */
+  .facts-band{background:var(--lime)}
+  .facts{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:24px;padding-top:28px;padding-bottom:28px}
+  .facts>div{display:flex;gap:14px;align-items:center}
+  .facts b{font-size:42px;font-weight:800;letter-spacing:-.03em;line-height:1;white-space:nowrap}
+  .facts span{font-size:16px;font-weight:600;line-height:1.25}
+
+  /* Направления */
+  .dir-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:44px}
+  .dir-card{display:flex;flex-direction:column;background:var(--pale)}
+  .dir-pic{height:216px;display:flex;align-items:center;justify-content:center;background:var(--lime)}
+  .dir-pic.olymp{background:var(--deep)} .dir-pic.code{background:var(--ink)}
+  .dir-pic svg{width:74%;height:166px}
+  .dir-body{flex:1;display:flex;flex-direction:column;padding:26px 26px 28px}
+  .dir-badge{order:1;margin-top:8px;font-size:15px;font-weight:600;color:var(--deep-2)}
+  .dir-body p{order:2;margin-top:14px;font-size:16px;flex:1}
+  .dir-price{order:3;margin-top:22px}
+  .dir-price b{display:block;font-size:29px;font-weight:800;letter-spacing:-.02em;line-height:1.15}
+  .dir-price span{font-size:15px}
+  .dir-cta{order:4;margin-top:18px}
+  .dir-body p.dir-extra{order:5;flex:none;font-size:15px;font-weight:600}
+  .dir-extra a{color:var(--deep-2)}
+
+  @media(min-width:961px){
+    .dir-grid{grid-template-rows:auto repeat(6,auto)}
+    .dir-card,.dir-body{display:grid;grid-template-rows:subgrid;row-gap:0}
+    .dir-card{grid-row:span 7} .dir-body{grid-row:span 6}
+  }
+
+  /* Календарь */
+  .calendar{background:var(--green);position:relative}
+  .cal{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px 72px;align-items:center}
+  .cal-list{list-style:none;border-bottom:3px solid var(--ink)}
+  .cal-list li{border-top:3px solid var(--ink);padding:18px 0 20px}
+  .cal-list b{display:block;font-size:25px;font-weight:800;letter-spacing:-.02em;line-height:1.2}
+  .cal-list span{display:block;margin-top:4px}
+  .cal-note{margin-bottom:14px;font-weight:600}
+
+  /* Мини-группы */
+  .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px 64px;align-items:center}
+  .split img{width:100%;aspect-ratio:4/3;object-fit:cover;
+    clip-path:polygon(16% 0,100% 0,100% 84%,92% 84%,92% 92%,84% 92%,84% 100%,0 100%,0 16%,8% 16%,8% 8%,16% 8%)}
+  .feature{margin-top:30px;background:var(--sky);padding:28px 30px}
+  .feature p+p{margin-top:12px}
+  .feature strong{display:block;font-size:23px;font-weight:800;letter-spacing:-.02em;line-height:1.2;margin-bottom:8px}
+
+  /* Адрес */
+  .address{background:var(--lime)}
+  .addr{display:grid;grid-template-columns:1.5fr 1fr 1.2fr;gap:24px 48px;margin-top:40px}
+  .addr div{border-top:3px solid var(--ink);padding-top:18px}
+  .addr strong{font-size:22px;font-weight:800;letter-spacing:-.02em;line-height:1.25}
+  .addr a{color:inherit;text-decoration:none;white-space:nowrap} .addr a:hover{text-decoration:underline}
+
+  /* Вопросы */
+  .faq-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px 72px}
+  .faq{border-bottom:2px solid var(--ink)}
+  .faq details{border-top:2px solid var(--ink)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:20px 0;font-weight:700;font-size:19px;line-height:1.3}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"";flex:none;width:34px;height:34px;background:linear-gradient(var(--ink),var(--ink)) center/16px 3px no-repeat,linear-gradient(var(--ink),var(--ink)) center/3px 16px no-repeat,var(--lime)}
+  .faq details[open] summary::after{background:linear-gradient(var(--ink),var(--ink)) center/16px 3px no-repeat,var(--lime)}
+  .faq p{padding:0 54px 24px 0;max-width:72ch}
+
+  /* Заявка */
+  .signup{background:var(--sky);position:relative;padding:88px 0 0}
+  .signup .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:0 72px}
+  .signup .intro{display:flex;flex-direction:column}
+  .signup .intro p{margin-top:20px;font-size:18px;max-width:46ch}
+  .signup .intro a{color:var(--ink);font-weight:700;white-space:nowrap}
+  .hero-kid{display:block;height:270px;width:auto;margin:36px 0 0 24px;align-self:flex-start}
+  .signup .intro .hero-kid{margin-top:auto;padding-top:28px;height:300px}
+  .form-grid{background:#fff;padding:clamp(24px,3.2vw,40px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-self:start;margin-bottom:88px}
+  .form-grid label{display:flex;flex-direction:column;justify-content:flex-end;gap:7px;font-size:15px;font-weight:600}
+  .form-grid input,.form-grid select{font:500 16px/1.3 "Golos Text",Arial,sans-serif;min-height:54px;padding:0 10px;border:2px solid var(--ink);border-radius:0;background:#fff;color:var(--ink);width:100%}
+  .form-grid input:focus,.form-grid select:focus{outline:3px solid var(--green);outline-offset:0}
+  .form-grid button{grid-column:1/-1}
+  .form-grid button:disabled{opacity:.7;cursor:default}
+  .policy{grid-column:1/-1;font-size:14px;color:var(--ink-2)}
+  .form-ok{background:#fff;padding:32px;font-weight:700;font-size:20px;align-self:start;margin-bottom:88px}
+
+  footer{background:var(--ink);color:#fff;padding:44px 0;font-size:15px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:24px 56px;align-items:center}
+  footer .logo-w{width:170px;height:56px;flex:none}
+  footer .info{flex:1 1 480px;min-width:0}
+  footer .info p+p{margin-top:8px}
+  footer a{color:#fff} footer a:hover{color:var(--lime)}
+  footer a.js-tel{font-weight:700;white-space:nowrap}
+  [hidden]{display:none!important}
+
+  @media(max-width:1180px){.contacts .phone{display:none}}
+  @media(max-width:960px){
+    .nav{display:none} .contacts .phone{display:inline}
+    section{padding:72px 0}
+    .hero{padding:0;display:flex;flex-direction:column}
+    .hero-text{width:auto;padding:44px 0 36px}
+    .hero-photo{order:3;position:relative;width:auto;height:min(98vw,600px);
+      clip-path:polygon(0 48px,16% 48px,16% 24px,32% 24px,32% 0,100% 0,100% 100%,0 100%)}
+    .steps{display:none}
+    .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .dir-grid{grid-template-columns:minmax(0,1fr)}
+    .cal,.split,.faq-wrap,.signup .wrap{grid-template-columns:minmax(0,1fr)}
+    .addr{grid-template-columns:minmax(0,1fr)}
+    .signup{padding-top:72px}
+    .form-grid,.form-ok{order:-1;margin:32px 0 0}
+    .signup .intro{display:contents}
+    .signup h2{order:-3} .signup .intro p{order:-2}
+    .signup .intro .hero-kid{height:230px;margin:0 0 0 8px}
+  }
+  @media(max-width:960px){.hero-photo img{object-position:50% 20%}}
+  @media(max-width:600px){
+    .wrap{padding:0 18px}
+    section{padding:60px 0}
+    .contacts .phone{display:none}
+    .site-header .wrap{min-height:66px}
+    .logo svg{width:134px;height:44px}
+    h1{font-size:min(8.7vw,38px)}
+    .place{font-size:16px} .place b{display:table;margin-bottom:8px}
+    .hero-actions .btn,.hero-actions .btn-text{width:100%;text-align:center}
+    .facts{gap:22px 16px;padding:26px 18px}
+    .facts>div{flex-direction:column;align-items:flex-start;gap:6px}
+    .facts b{font-size:36px} .facts span br{display:none}
+    .dir-pic{height:180px} .dir-pic svg{height:140px}
+    .dir-body{padding:22px 20px 24px}
+    .calendar .btn{width:100%}
+    .feature{padding:24px 20px}
+    .faq summary{font-size:18px} .faq p{padding-right:0}
+    .form-grid{grid-template-columns:minmax(0,1fr)}
+  }
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+  /* ===== Политика ===== */
+  .doc{max-width:860px;padding-top:56px;padding-bottom:88px} .doc h1{font-size:clamp(29px,3.6vw,46px);text-wrap:balance} .doc .updated{margin-top:18px;font-weight:600}
+  .doc h2{font-size:clamp(22px,2vw,27px);margin-top:52px} .doc p{margin-top:14px} .doc ul{margin:14px 0 0 0;list-style:none;display:grid;gap:8px} .doc li{padding-left:28px;position:relative} .doc li::before{content:"";position:absolute;left:0;top:.42em;width:12px;height:12px;background:var(--lime)}
+  .doc .box{background:var(--pale);padding:26px 30px;margin-top:22px} .doc .box p{margin:0;overflow-wrap:anywhere} footer p{overflow-wrap:anywhere}
 </style>
 </head>
 <body>
-<div class="wrap">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="logo" viewBox="0 0 2360 778"><path fill="currentColor" fill-rule="evenodd" transform="" d="M264 778C264 777 263 777 263 777C261 776 257 774 256 771C255 770 255 768 255 760L255 751L217 750L179 750L176 749C175 748 173 746 172 745L171 742L170 719L170 695L116 694L61 694L59 693C57 692 55 689 54 687C53 687 53 662 53 632L53 577L30 576C11 576 8 576 7 575C4 574 2 572 1 569L0 566L0 404C0 307 0 242 0 242C1 241 1 240 2 239C2 237 4 235 7 234L8 233L30 232L53 232L53 190C53 157 53 147 54 146C55 143 58 141 62 140C63 139 78 139 120 139L176 139L177 97L177 56L178 53C179 52 180 51 181 50C184 47 185 47 221 47L255 47L255 28C255 12 255 9 256 8C257 5 259 3 262 1L264 -0L310 -0L355 -0L357 1C361 3 364 7 364 11C364 13 364 14 364 14C364 14 366 13 367 12C373 8 384 3 391 2C393 1 395 1 396 0C398 -0 415 -0 417 0C418 1 421 1 424 2C426 2 429 2 430 3C431 3 434 3 436 4C439 5 442 5 442 5C443 6 445 6 448 7C455 9 465 13 471 16C472 16 474 17 475 18C479 19 491 25 495 27C498 29 499 30 503 32C514 38 534 52 542 58C543 59 545 61 548 62C569 72 584 91 590 114C592 121 592 124 592 134C592 144 591 151 588 159C588 161 587 163 587 163C587 163 588 164 589 164C596 165 607 169 614 173C625 178 633 184 642 193C656 207 663 220 669 240C672 249 674 271 672 280C671 287 671 290 670 295L668 300L671 302C672 304 673 305 674 305C676 307 683 317 685 321C690 329 693 336 696 348C697 350 698 356 699 360C700 365 700 383 700 387C699 389 699 392 698 394C696 407 691 421 684 432C683 434 682 436 682 436C682 436 683 438 684 440C686 443 691 454 693 457C696 465 697 472 698 478C699 480 699 483 700 485C700 489 700 507 699 513C694 543 677 569 651 586L646 589L646 602C646 609 646 616 646 618C644 629 643 634 640 642C630 672 609 697 581 711C575 714 571 716 566 717L563 718L559 723C542 749 516 767 488 774C486 775 483 775 482 775C482 776 479 776 476 776C473 777 470 777 468 778C465 778 453 778 449 778C448 777 444 777 442 776C435 776 428 774 421 772C408 767 392 759 382 750C377 746 369 737 366 734C365 733 365 732 364 732C364 732 364 740 364 750C364 763 364 768 363 770C362 773 359 776 356 777L353 778L309 778C284 778 264 778 264 778ZM339 683C339 627 339 615 338 614C338 614 328 613 306 613C272 613 275 613 271 610C267 606 267 608 267 550L267 500L280 500L292 500L292 544C292 569 293 588 293 588C293 588 304 588 316 588L339 588L339 449L339 311L302 311C278 311 266 311 266 311C266 328 266 396 266 396C266 396 272 396 279 396L291 396L291 409C291 417 291 421 290 422C290 422 281 422 269 422L249 421L247 420C245 419 243 418 242 415L241 413L240 362L240 311L190 311C157 311 140 311 140 311C140 311 140 330 140 354L140 396L170 396L199 396L202 397C203 398 204 399 205 400C208 404 208 400 208 465L208 526L207 528C206 531 203 533 200 534C198 534 195 534 178 534L158 534L158 522L158 509L170 509L183 509L183 465L183 421L161 421C150 421 140 421 140 421C140 422 140 430 140 440L140 459L127 459L114 459L114 377C114 326 115 295 115 294C116 290 118 288 122 286L124 285L231 285L339 285L339 240L339 196L315 196L292 196L292 221L291 246L279 246L266 246L266 216C266 179 266 178 270 174C274 171 272 171 307 171L339 171L339 98C339 38 339 26 338 26C338 25 330 25 309 25L280 25L280 59L280 94L268 94L255 94L255 83L255 73L228 73L202 72L202 106L202 139L215 139L227 139L227 152L227 164L152 164L78 165L78 198L78 232L109 232L140 233L140 245C140 255 140 258 139 258C139 258 114 258 83 258C52 258 27 258 26 258L26 258L26 405L26 551L27 551C27 551 33 551 40 551L53 551L53 536L53 520L66 520L78 520L78 595L78 669L124 669L170 669L171 623L171 577L183 577L196 577L196 651L196 725L226 725L255 725L255 704L255 683L268 683L280 683L280 717C280 736 280 752 280 752C280 752 287 752 310 752L339 752L339 683ZM473 752C482 750 486 749 491 747C514 738 530 724 542 703C545 698 547 697 554 695C577 688 596 672 608 651C611 647 611 646 613 641C620 627 622 607 620 592C619 582 619 580 620 577C622 574 624 572 629 569C650 559 665 541 672 519C677 500 675 478 666 460C664 456 664 456 662 457C648 468 639 473 621 478C620 479 617 479 614 480C601 482 592 483 588 481C583 479 581 475 581 470C581 462 586 457 594 457C597 457 607 456 610 455C610 455 612 455 613 454C639 448 662 427 670 402C673 394 674 390 675 382C676 371 674 361 670 349C666 336 658 325 646 313C641 308 640 304 642 297C648 282 649 266 646 252C645 248 645 246 644 243C635 216 614 196 586 189C579 187 576 187 566 187C552 187 543 189 530 195C504 208 485 237 485 266C485 270 484 272 482 275C480 279 477 280 472 280C468 280 466 279 464 277C460 274 460 272 460 265C460 256 461 251 463 242C471 209 494 183 525 170C526 169 527 169 528 168C530 167 538 165 542 164C550 162 552 162 554 162C559 162 560 162 561 158C568 145 569 127 564 114C555 93 535 79 513 79C492 79 474 90 464 108C462 113 461 114 458 115C452 119 444 116 441 110C439 107 439 101 441 98C444 92 445 90 448 86C459 72 473 62 493 56C494 56 493 55 487 52C477 46 466 41 456 36C448 33 438 30 427 28C418 26 406 25 400 26C393 27 393 27 388 29C378 34 371 42 366 52C364 59 364 58 364 119C364 150 364 175 364 175C364 175 366 174 368 173C378 166 387 163 400 161C410 160 416 164 417 171C418 175 417 180 414 183C411 185 409 186 404 187C391 188 383 191 376 199C369 206 367 211 365 220C364 224 364 662 365 668C366 681 368 688 373 698C378 708 383 716 392 724C398 731 401 733 407 737C419 745 434 750 449 752C454 753 469 752 473 752ZM426 669C424 668 422 665 421 663C420 661 419 647 420 642C422 634 424 624 426 619C433 604 440 593 450 582C460 573 473 564 484 559L486 559L486 556C487 553 486 540 486 537C485 535 485 533 484 532C484 529 481 521 480 518C471 498 456 483 435 475C428 471 417 469 410 469C401 469 397 467 394 462C392 459 392 453 394 450C396 447 399 445 402 444C404 443 416 444 420 444C422 445 424 445 426 446C459 452 490 477 503 508C504 509 504 511 505 511C506 515 509 526 510 532C511 535 512 546 512 549L512 552L513 552C516 551 527 551 530 552C533 552 537 556 538 560C540 568 535 576 527 576C517 576 503 579 495 583C473 592 456 610 449 631C446 639 445 645 445 656C444 663 442 667 437 669C435 670 429 670 426 669ZM561 428C531 426 505 407 493 380C491 375 489 370 488 366C488 360 488 361 480 359C464 357 446 349 433 338C422 329 419 325 420 320C420 312 425 308 432 308C436 308 438 309 442 313C465 335 496 341 526 331C549 324 569 304 576 280C579 272 580 268 581 258C581 253 581 250 582 249C587 239 601 240 605 250C607 254 606 266 603 278C596 311 572 339 541 353C537 354 535 355 527 357C526 358 523 358 520 359C517 360 514 360 514 360C513 361 516 370 519 375C527 390 541 399 557 402C559 403 562 403 564 403C566 403 569 403 570 404C579 407 582 418 575 425C572 428 568 429 561 428Z"/><path fill="currentColor" fill-rule="evenodd" transform="translate(880 302) scale(1.057 1.057)" d="M0 74L0 0L15 0L30 0L30 1C30 2 30 19 30 40C30 61 30 78 30 78C30 79 31 78 31 77C31 76 32 75 32 74C33 72 34 69 36 67C37 64 38 62 38 62C38 61 38 61 39 60C39 59 39 58 39 58C39 58 40 55 42 53C43 51 44 48 44 48C44 48 44 47 44 46C45 45 45 45 45 44C45 44 47 41 48 38C49 35 51 32 51 32C51 32 51 31 51 31C51 30 53 28 54 24C55 21 57 19 57 18C57 18 57 17 57 17C58 16 58 15 59 14C59 13 59 12 59 7C59 4 59 1 60 1L60 -0L74 -0L89 -0L89 1C89 1 89 35 89 75L89 149L74 149L59 149L59 119C59 95 59 88 59 88C58 89 58 89 57 92C56 94 55 96 55 97C54 98 54 100 53 100C53 101 53 102 53 102C53 102 51 105 50 108C49 111 47 114 47 114C47 115 47 115 46 116C46 117 46 118 46 118C46 118 45 121 44 123C42 125 41 128 41 128C41 128 41 129 41 130C40 131 40 131 40 132C40 132 38 135 37 138C36 141 34 144 34 144C34 145 33 147 33 148L32 149L16 149L0 149L0 74ZM119 75C119 35 119 1 119 1L119 0L134 0C142 0 149 0 149 0C149 0 149 14 149 30L149 60L164 60L178 60L179 30C179 14 179 0 179 0C179 0 186 -0 194 -0C207 -0 208 0 208 1C209 1 209 34 209 75L209 149L194 149L179 149L179 120L179 90L178 90C178 90 171 90 163 90L149 90L149 119L149 149L134 149L119 149L119 75ZM268 90L268 30L253 30L238 30L238 15L238 0L283 0L328 -0L328 1C328 2 328 8 328 16L328 30L313 30L298 30L298 90L298 149L283 149L268 149L268 90ZM357 75C357 35 357 1 358 1L358 0L395 0L432 0L432 1C432 2 432 8 432 16L432 30L410 30C398 30 388 30 388 30C387 30 387 54 387 59C387 60 391 60 406 60C419 60 424 60 424 60C425 60 425 88 424 89C424 90 422 90 406 90C394 90 388 90 387 90C387 90 387 119 388 119C388 119 398 119 410 119L432 120L432 134L432 149L395 149L357 149L357 75ZM447 134C447 123 447 119 447 119C448 119 451 119 454 119C458 119 461 119 461 119C462 119 462 108 462 72L462 25L463 22C465 16 468 10 473 6C476 4 481 2 483 2C485 1 487 1 487 0C489 0 494 0 520 0L551 0L551 1C551 2 551 35 551 76L551 149L536 149L521 149L521 90C521 57 521 30 521 30C521 30 514 30 506 30L492 30L492 77C492 110 491 124 491 125C489 134 483 142 476 146C474 147 470 148 469 148C469 148 468 148 468 148C467 149 465 149 457 149L447 149L447 134ZM566 134C566 125 566 120 566 119C567 119 570 119 573 119C578 119 580 119 581 119C581 119 581 111 581 72L581 26L582 23C585 12 594 2 605 1C606 1 607 0 607 0C607 0 619 0 639 0L670 -0L670 1C670 1 670 34 670 75L670 149L655 149L640 149L640 90L640 30L626 30C616 30 611 30 611 30C611 31 611 38 611 76C611 125 611 125 609 129C606 138 598 145 590 147C589 148 588 148 587 149C586 149 584 149 576 149L566 149L566 134ZM700 75L700 0L737 0L774 0L774 15L774 30L752 30L730 30L730 45L730 60L748 60L767 60L767 75L767 90L749 90L730 90L730 104L730 119L752 119C764 119 774 119 774 119C774 120 774 123 774 134L774 149L737 149L700 149L700 75ZM804 75C804 34 804 1 805 1C805 0 806 0 819 0L834 0L834 29C834 45 834 59 834 59C834 60 838 60 839 59C839 59 840 58 840 56C842 54 844 49 846 44C847 43 849 40 850 38C851 36 853 33 854 31C854 29 856 26 857 24C858 22 860 19 861 17C862 16 863 13 864 11C867 5 870 3 875 1C876 0 879 0 885 0L894 -0L894 1C894 2 894 8 894 16L894 30L891 30C889 30 888 30 888 30C888 31 886 33 885 36C882 41 881 44 877 51C875 55 874 57 869 66C868 69 866 71 866 72C865 75 864 75 865 76C868 81 869 84 871 87C872 89 874 92 874 94C875 95 877 98 878 100C879 102 881 105 881 107C882 109 884 112 885 114C886 117 888 119 888 119C888 119 889 119 891 119L894 120L894 134L894 149L885 149L875 149L873 148C869 146 867 143 864 139C863 137 862 134 861 132C860 130 858 127 857 126C856 124 855 121 854 119C853 117 851 114 850 112C850 111 848 108 847 106C846 104 844 101 843 99C842 97 841 94 840 93C840 92 839 90 839 90C838 90 835 90 834 90C834 90 834 97 834 120L834 149L819 149L804 149L804 75ZM953 90C953 41 953 31 953 30C953 30 948 30 938 30L924 30L923 16C923 8 923 2 924 1L924 0L968 0L1013 0L1013 1C1013 1 1013 8 1013 16L1013 30L998 30L983 30L983 90L983 149L968 149L953 149L953 90ZM1043 75C1043 35 1043 1 1043 1L1043 -0L1058 0L1072 0L1072 39C1072 63 1072 78 1073 78C1073 78 1074 77 1074 76C1074 76 1076 72 1076 71C1076 71 1078 68 1079 65C1080 62 1082 59 1082 59C1082 58 1082 58 1082 57C1082 57 1084 54 1085 51C1087 45 1088 45 1088 44C1088 43 1090 40 1092 36C1093 33 1095 29 1095 29C1095 29 1095 28 1095 28C1095 27 1097 25 1098 22C1101 16 1101 15 1101 14C1102 13 1102 12 1102 7C1102 4 1102 1 1102 1L1102 -0L1117 -0L1132 0L1132 74L1132 149L1117 149L1102 149L1102 119C1102 102 1102 88 1102 88C1102 88 1101 88 1101 89C1101 89 1100 91 1099 95C1098 95 1098 97 1097 97C1097 98 1097 99 1097 99C1097 99 1095 102 1094 105C1093 108 1091 111 1091 111C1091 112 1091 112 1090 113C1090 114 1090 115 1090 115C1090 115 1088 118 1087 121C1085 127 1084 127 1084 129C1084 129 1082 132 1081 135C1080 138 1078 141 1078 141C1078 141 1078 142 1078 143C1077 143 1077 144 1077 145C1076 146 1076 147 1075 148L1075 149L1059 149L1043 149L1043 75ZM1185 148C1185 148 1184 148 1184 148C1184 148 1183 148 1182 147C1174 145 1167 138 1164 130C1162 126 1162 124 1162 115C1162 109 1162 105 1162 105L1162 104L1176 104C1184 104 1191 104 1191 105C1192 105 1192 106 1192 112C1192 117 1192 119 1192 119C1193 120 1220 120 1221 119C1222 118 1222 91 1221 90C1221 90 1217 90 1205 90C1188 90 1186 90 1181 88C1172 84 1166 77 1163 67L1162 64L1162 33C1162 16 1162 2 1162 1L1162 -0L1177 0L1192 0L1192 30C1192 46 1192 60 1192 60C1192 60 1199 60 1206 60C1214 60 1221 60 1221 60C1221 60 1221 46 1221 30L1222 0L1236 0L1251 -0L1251 1C1251 2 1251 30 1251 64L1251 124L1250 127C1248 133 1247 136 1243 140C1240 143 1232 148 1229 148C1228 148 1228 148 1227 148C1227 149 1187 149 1185 148ZM1281 75L1281 0L1297 0L1313 0L1313 2C1314 3 1314 4 1314 6C1315 7 1315 8 1315 9C1316 10 1316 11 1316 12C1317 13 1317 15 1317 16C1318 16 1318 18 1318 19C1319 20 1319 21 1319 22C1320 23 1320 24 1320 26C1321 27 1321 28 1321 29C1322 30 1322 31 1322 32C1323 33 1323 35 1323 36C1324 36 1324 38 1324 39C1325 40 1325 41 1325 42C1326 43 1326 44 1326 46C1327 47 1327 48 1327 49C1328 50 1328 51 1328 52C1329 53 1329 55 1329 56C1330 56 1330 58 1330 59C1331 60 1331 61 1331 62C1332 63 1332 64 1332 66C1333 67 1333 68 1333 69C1334 70 1334 71 1334 72C1335 73 1335 75 1336 76C1336 76 1336 78 1337 79C1337 80 1337 81 1338 82C1338 83 1338 84 1338 85C1340 90 1340 91 1340 91C1341 91 1341 90 1342 88C1342 86 1343 84 1343 83C1343 82 1344 81 1344 80C1344 79 1345 77 1345 77C1345 76 1346 74 1346 73C1346 72 1347 71 1347 70C1347 69 1348 68 1348 67C1348 66 1349 64 1349 63C1349 62 1350 61 1350 60C1350 59 1351 58 1351 57C1351 56 1352 54 1352 53C1352 52 1353 51 1353 50C1353 49 1354 48 1354 47C1355 44 1356 42 1356 40C1357 38 1357 36 1358 33C1358 32 1359 31 1359 30C1359 29 1360 28 1360 27C1361 25 1361 23 1362 20C1362 20 1363 19 1364 14C1364 13 1365 12 1365 11C1365 9 1366 7 1367 4C1367 3 1368 1 1368 1L1368 0L1384 0L1400 0L1400 74L1400 149L1385 149L1370 149L1370 124C1370 104 1370 99 1370 99C1370 99 1369 100 1369 100C1369 101 1368 106 1367 109C1366 110 1366 112 1365 115C1365 116 1364 119 1363 121C1363 122 1362 126 1360 130C1359 134 1358 138 1358 138C1357 140 1357 143 1356 145C1356 146 1355 147 1355 148L1355 149L1341 149L1326 149L1323 139C1322 133 1320 128 1320 127C1320 126 1319 125 1319 124C1318 122 1318 120 1317 118C1317 117 1316 113 1314 109C1313 105 1312 101 1312 100C1312 99 1311 99 1311 100C1311 100 1311 111 1311 125L1311 149L1296 149L1281 149L1281 75Z"/></symbol></defs></svg>
+<header class="site-header"><div class="wrap"><a class="logo" href="/" aria-label="Интеллектиум — на главную"><svg aria-hidden="true"><use href="#logo"/></svg></a></div></header>
+<main class="wrap doc">
   <h1>Политика в отношении обработки персональных данных</h1>
   <p class="updated">Детский центр «Интеллектиум» · Санкт-Петербург · редакция от 28 июля 2026 года</p>
 
@@ -79,9 +256,7 @@
   <h2>9. Изменения Политики</h2>
   <p>Оператор вправе вносить изменения в настоящую Политику. Новая редакция вступает в силу с момента её размещения, если иное не предусмотрено новой редакцией.</p>
 
-  <footer>
-    ИП Харин Александр Владимирович · ОГРНИП 322183200022104 · г. Санкт-Петербург, ул. Оптиков, 45к1 · <a href="mailto:alexandrharin87@gmail.com">alexandrharin87@gmail.com</a>
-  </footer>
-</div>
+  </main>
+<footer><div class="wrap"><svg class="logo-w" role="img" aria-label="Интеллектиум"><use href="#logo"/></svg><div class="info"><p>ИП Харин Александр Владимирович · ОГРНИП 322183200022104 · г. Санкт-Петербург, ул. Оптиков, 45к1 · <a href="mailto:alexandrharin87@gmail.com">alexandrharin87@gmail.com</a></p></div></div></footer>
 </body>
 </html>
